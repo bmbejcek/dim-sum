@@ -2,7 +2,7 @@
 
 Predicted eclipses of candidate eclipsing binary stars, published before they happen so anyone can check them afterward.
 
-Stars: TIC 219095442, TIC 233061142, TIC 193579687, TIC 313451588. `PREDICTIONS.md` has the times and `predictions.csv` has the same data in machine form. The commit and release times on this repository are the dated record.
+Stars: TIC 219095442, TIC 233061142, TIC 193579687, TIC 313451588 (published 2026-11-28 UTC) and TIC 86378094 (added 2026-12-01 UTC). `PREDICTIONS.md` has the times and `predictions.csv` has the same data in machine form. The commit and release times on this repository are the dated record.
 
 ## How the times were made
 
