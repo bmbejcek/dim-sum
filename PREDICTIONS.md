@@ -1,6 +1,6 @@
 # Predictions
 
-**Correction, 2026-12-01 (UTC):** the UTC column of the first version (2026-11-28) gave the time at the solar system's barycenter (BJD converted to UTC), not the time at Earth. The UTC column now gives the time at the center of the Earth; it differs from the first version by -2 to +4 minutes. The BJD_TDB times of the first four stars are unchanged: they are the predictions and they are the definitive times. TIC 86378094 was added on 2026-12-01 (UTC), TIC 400006537 on 2026-12-01 (UTC).
+**Correction, 2026-12-01 (UTC):** the UTC column of the first version (2026-11-28) gave the time at the solar system's barycenter (BJD converted to UTC), not the time at Earth. The UTC column now gives the time at the center of the Earth; it differs from the first version by -2 to +4 minutes. The BJD_TDB times of the first four stars are unchanged: they are the predictions and they are the definitive times. TIC 86378094 and TIC 400006537 were added on 2026-12-01 (UTC). TIC 149453688 was added on 2026-12-02 (UTC).
 
 Mid-eclipse times of the deepest eclipse of each star, BJD (TDB) and UTC. One-sigma-style errors that also cover the difference between two independent time measurements; please plan for twice the error.
 
@@ -10,6 +10,7 @@ Mid-eclipse times of the deepest eclipse of each star, BJD (TDB) and UTC. One-si
 | 2026-11-28 09:06 UTC | TIC 233061142 | 269.75512, +60.63941 | 13.38 | 19.8% | 4.9 h | +- 3.0 | 2461372.8792 |
 | 2026-12-04 21:20 UTC | TIC 86378094 | 144.81366, +64.90158 | 13.45 | 26.1% | 5.2 h | +- 3.0 | 2461379.3923 |
 | 2026-12-06 11:52 UTC | TIC 193579687 | 265.87172, +46.11283 | 13.03 | 48.0% | 4.7 h | +- 38.9 | 2461380.9932 |
+| 2026-12-08 06:35 UTC | TIC 149453688 | 141.29890, +24.92154 | 13.11 | 30.2% | 5.7 h | +- 10.0 | 2461382.7782 |
 | 2026-12-10 22:06 UTC | TIC 313451588 | 198.07448, +74.37333 | 13.14 | 16.1% | 2.8 h | +- 3.0 | 2461385.4229 |
 | 2026-12-11 11:34 UTC | TIC 233061142 | 269.75512, +60.63941 | 13.38 | 19.8% | 4.9 h | +- 3.0 | 2461385.9825 |
 | 2026-12-12 07:25 UTC | TIC 400006537 | 54.76307, +9.32635 | 13.00 | 37.1% | 7.7 h | +- 3.0 | 2461386.8151 |
@@ -19,17 +20,31 @@ Mid-eclipse times of the deepest eclipse of each star, BJD (TDB) and UTC. One-si
 | 2026-12-23 12:37 UTC | TIC 313451588 | 198.07448, +74.37333 | 13.14 | 16.1% | 2.8 h | +- 3.0 | 2461398.0284 |
 | 2026-12-24 14:03 UTC | TIC 233061142 | 269.75512, +60.63941 | 13.38 | 19.8% | 4.9 h | +- 3.0 | 2461399.0859 |
 | 2026-12-30 03:12 UTC | TIC 400006537 | 54.76307, +9.32635 | 13.00 | 37.1% | 7.7 h | +- 3.0 | 2461404.6381 |
+| 2026-12-30 15:09 UTC | TIC 149453688 | 141.29890, +24.92154 | 13.11 | 30.2% | 5.7 h | +- 10.0 | 2461405.1362 |
 | 2027-01-04 17:35 UTC | TIC 193579687 | 265.87172, +46.11283 | 13.03 | 48.0% | 4.7 h | +- 38.9 | 2461410.2319 |
 | 2027-01-08 18:37 UTC | TIC 86378094 | 144.81366, +64.90158 | 13.45 | 26.1% | 5.2 h | +- 3.0 | 2461414.2800 |
 | 2027-01-16 16:33 UTC | TIC 219095442 | 269.41421, +70.05343 | 13.06 | 43.5% | 6.3 h | +- 6.1 | 2461422.191 |
 | 2027-01-16 22:59 UTC | TIC 400006537 | 54.76307, +9.32635 | 13.00 | 37.1% | 7.7 h | +- 3.0 | 2461422.4612 |
+| 2027-01-21 23:43 UTC | TIC 149453688 | 141.29890, +24.92154 | 13.11 | 30.2% | 5.7 h | +- 10.0 | 2461427.4942 |
 | 2027-01-26 05:16 UTC | TIC 86378094 | 144.81366, +64.90158 | 13.45 | 26.1% | 5.2 h | +- 3.0 | 2461431.7238 |
 | 2027-02-03 18:47 UTC | TIC 400006537 | 54.76307, +9.32635 | 13.00 | 37.1% | 7.7 h | +- 3.0 | 2461440.2842 |
 | 2027-02-12 15:55 UTC | TIC 86378094 | 144.81366, +64.90158 | 13.45 | 26.1% | 5.2 h | +- 3.0 | 2461449.1677 |
+| 2027-02-13 08:18 UTC | TIC 149453688 | 141.29890, +24.92154 | 13.11 | 30.2% | 5.7 h | +- 10.0 | 2461449.8522 |
 | 2027-02-20 00:27 UTC | TIC 219095442 | 269.41421, +70.05343 | 13.06 | 43.5% | 6.3 h | +- 6.1 | 2461456.5198 |
 | 2027-02-21 14:34 UTC | TIC 400006537 | 54.76307, +9.32635 | 13.00 | 37.1% | 7.7 h | +- 3.0 | 2461458.1072 |
 | 2027-03-02 02:35 UTC | TIC 86378094 | 144.81366, +64.90158 | 13.45 | 26.1% | 5.2 h | +- 3.0 | 2461466.6115 |
+| 2027-03-07 16:55 UTC | TIC 149453688 | 141.29890, +24.92154 | 13.11 | 30.2% | 5.7 h | +- 10.0 | 2461472.2102 |
 | 2027-03-11 10:22 UTC | TIC 400006537 | 54.76307, +9.32635 | 13.00 | 37.1% | 7.7 h | +- 3.0 | 2461475.9302 |
+
+Second eclipses of TIC 149453688 (25% deep in the TESS band, 7.0 h long), not in the table above and not in predictions.csv:
+
+| When (UTC) | Star | Error (minutes) | BJD_TDB |
+| --- | --- | --- | --- |
+| 2026-12-12 09:17 UTC | TIC 149453688 | +- 10.0 | 2461386.8904 |
+| 2027-01-03 17:50 UTC | TIC 149453688 | +- 10.0 | 2461409.2483 |
+| 2027-01-26 02:24 UTC | TIC 149453688 | +- 10.0 | 2461431.6063 |
+| 2027-02-17 10:59 UTC | TIC 149453688 | +- 10.0 | 2461453.9642 |
+| 2027-03-11 19:36 UTC | TIC 149453688 | +- 10.0 | 2461476.3221 |
 
 ## Ephemerides
 
@@ -39,7 +54,8 @@ Mid-eclipse times of the deepest eclipse of each star, BJD (TDB) and UTC. One-si
 | TIC 233061142 | 13.103392 | 2459734.95516 | 2e-06 |
 | TIC 86378094 | 17.443843 | 2461379.39230 | 1e-05 |
 | TIC 400006537 | 17.823012 | 2458446.01815 | 6e-06 |
+| TIC 149453688 | 22.3579 | 2461382.77820 | 1e-04 |
 | TIC 193579687 | 14.619354 | 2459729.0064 | 6e-05 |
 | TIC 219095442 | 34.328883 | 2459774.40457 | 3e-06 |
 
-BJD_TDB is the definitive time. UTC is the time at the center of the Earth, rounded to the minute. TIC 193579687: its eclipse times wander by minutes, so its error is wide (a third star may be pulling on it).
+BJD_TDB is the definitive time. UTC is the time at the center of the Earth, rounded to the minute. TIC 193579687: its eclipse times wander by minutes, so its error is wide (a third star may be pulling on it). TIC 149453688: a third star shifts its eclipse times by up to half an hour, so the times listed come from a fit of a third star to 33 measured eclipse times from 2006 to 2025 (SuperWASP, ZTF, TESS); its period and epoch above are only approximate.
