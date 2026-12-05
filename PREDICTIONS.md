@@ -1,6 +1,6 @@
 # Predictions
 
-**Correction, 2026-12-01 (UTC):** the UTC column of the first version (2026-11-28) gave the time at the solar system's barycenter (BJD converted to UTC), not the time at Earth. The UTC column now gives the time at the center of the Earth; it differs from the first version by -2 to +4 minutes. The BJD_TDB times of the first four stars are unchanged: they are the predictions and they are the definitive times. TIC 86378094 and TIC 400006537 were added on 2026-12-01 (UTC). TIC 149453688 was added on 2026-12-02 (UTC). TIC 219863759, TIC 356228198 and TIC 406518211 were added on 2026-12-03 (UTC).
+**Correction, 2026-12-01 (UTC):** the UTC column of the first version (2026-11-28) gave the time at the solar system's barycenter (BJD converted to UTC), not the time at Earth. The UTC column now gives the time at the center of the Earth; it differs from the first version by -2 to +4 minutes. The BJD_TDB times of the first four stars are unchanged: they are the predictions and they are the definitive times. TIC 86378094 and TIC 400006537 were added on 2026-12-01 (UTC). TIC 149453688 was added on 2026-12-02 (UTC). TIC 219863759, TIC 356228198 and TIC 406518211 were added on 2026-12-03 (UTC). On 2026-12-05 (UTC) the times of TIC 219863759, TIC 356228198 and TIC 406518211 were extended through September 2027, from the same periods and epochs; after 2027-03-11 the table lists only these stars.
 
 Mid-eclipse times of the deepest eclipse of each star, BJD (TDB) and UTC. One-sigma-style errors that also cover the difference between two independent time measurements; please plan for twice the error.
 
@@ -47,6 +47,33 @@ Mid-eclipse times of the deepest eclipse of each star, BJD (TDB) and UTC. One-si
 | 2027-03-02 02:35 UTC | TIC 86378094 | 144.81366, +64.90158 | 13.45 | 26.1% | 5.2 h | +- 3.0 | 2461466.6115 |
 | 2027-03-07 16:55 UTC | TIC 149453688 | 141.29890, +24.92154 | 13.11 | 30.2% | 5.7 h | +- 10.0 | 2461472.2102 |
 | 2027-03-11 10:22 UTC | TIC 400006537 | 54.76307, +9.32635 | 13.00 | 37.1% | 7.7 h | +- 3.0 | 2461475.9302 |
+| 2027-03-14 15:03 UTC | TIC 219863759 | 258.42279, +71.61166 | 12.95 | 18.9% | 5.9 h | +- 3.0 | 2461479.1282 |
+| 2027-03-17 21:00 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461482.3758 |
+| 2027-03-19 14:24 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461484.1010 |
+| 2027-04-05 15:20 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461501.1402 |
+| 2027-04-07 02:17 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461502.5954 |
+| 2027-04-24 09:40 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461519.9045 |
+| 2027-04-25 14:10 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461521.0899 |
+| 2027-04-26 17:25 UTC | TIC 219863759 | 258.42279, +71.61166 | 12.95 | 18.9% | 5.9 h | +- 3.0 | 2461522.2266 |
+| 2027-05-13 04:00 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461538.6688 |
+| 2027-05-14 02:03 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461539.5843 |
+| 2027-05-31 22:21 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461557.4331 |
+| 2027-06-01 13:55 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461558.0788 |
+| 2027-06-08 19:48 UTC | TIC 219863759 | 258.42279, +71.61166 | 12.95 | 18.9% | 5.9 h | +- 3.0 | 2461565.3251 |
+| 2027-06-19 16:41 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461576.1974 |
+| 2027-06-20 01:47 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461576.5732 |
+| 2027-07-08 11:02 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461594.9617 |
+| 2027-07-08 13:39 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461595.0677 |
+| 2027-07-21 22:10 UTC | TIC 219863759 | 258.42279, +71.61166 | 12.95 | 18.9% | 5.9 h | +- 3.0 | 2461608.4235 |
+| 2027-07-27 01:30 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461613.5621 |
+| 2027-07-27 05:23 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461613.7260 |
+| 2027-08-14 13:22 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461632.0565 |
+| 2027-08-14 23:44 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461632.4903 |
+| 2027-09-02 01:13 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461650.5510 |
+| 2027-09-02 18:05 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461651.2547 |
+| 2027-09-03 00:31 UTC | TIC 219863759 | 258.42279, +71.61166 | 12.95 | 18.9% | 5.9 h | +- 3.0 | 2461651.5220 |
+| 2027-09-20 13:04 UTC | TIC 406518211 | 288.94669, +85.00917 | 13.73 | 21.6% | 2.9 h | +- 3.0 | 2461669.0454 |
+| 2027-09-21 12:26 UTC | TIC 356228198 | 267.29187, +53.29482 | 13.59 | 19.8% | 4.2 h | +- 3.0 | 2461670.0190 |
 
 Second eclipses of TIC 149453688 (25% deep in the TESS band, 7.0 h long), not in the table above and not in predictions.csv:
 
