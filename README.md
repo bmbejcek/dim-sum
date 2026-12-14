@@ -2,11 +2,11 @@
 
 Predicted eclipses of candidate eclipsing binary stars, published before they happen so anyone can check them afterward.
 
-Stars: TIC 219095442, TIC 233061142, TIC 193579687, TIC 313451588 (published 2026-11-28 UTC); TIC 86378094, TIC 400006537 (added 2026-12-01 UTC); TIC 149453688 (added 2026-12-02 UTC); TIC 219863759, TIC 356228198, TIC 406518211 (added 2026-12-03 UTC); TIC 165719533, TIC 198178416, TIC 199660944, TIC 160519319, TIC 116162539, TIC 277712246 (added 2026-12-09 UTC). `PREDICTIONS.md` has the times and `predictions.csv` has the same data in machine form. The commit and release times on this repository are the dated record.
+Stars: TIC 219095442, TIC 233061142, TIC 193579687, TIC 313451588 (published 2026-11-28 UTC); TIC 86378094, TIC 400006537 (added 2026-12-01 UTC); TIC 149453688 (added 2026-12-02 UTC); TIC 219863759, TIC 356228198, TIC 406518211 (added 2026-12-03 UTC); TIC 165719533, TIC 198178416, TIC 199660944, TIC 160519319, TIC 116162539, TIC 277712246 (added 2026-12-09 UTC); TIC 356920090, TIC 353783699 (added 2026-12-14 UTC). `PREDICTIONS.md` has the times and `predictions.csv` has the same data in machine form. The commit and release times on this repository are the dated record.
 
 ## How the times were made
 
-- Eclipse times were measured from public TESS light curves (NASA/MAST): QLP, and TGLC for TIC 356228198, TIC 406518211, TIC 165719533, TIC 198178416, TIC 199660944 and TIC 160519319.
+- Eclipse times were measured from public TESS light curves (NASA/MAST): QLP, and TGLC for TIC 356228198, TIC 406518211, TIC 165719533, TIC 198178416, TIC 199660944, TIC 160519319, TIC 356920090 and TIC 353783699.
 - They were measured twice with separately written procedures. The published times are from the second, which also corrects wrong time stamps that exist in some TESS sectors; the errors cover the difference between the two.
 - ZTF helped choose between possible periods. NEOWISE, an infrared survey, sees the same eclipses and was not used to find or tune them.
 - TIC 160519319, TIC 116162539 and TIC 277712246 are the exception: NEOWISE does not clearly see their eclipses. ZTF sees them dim at the predicted times, but ZTF also helped choose their periods, so the project does not count it as an independent check for them.
@@ -28,7 +28,10 @@ Stars: TIC 219095442, TIC 233061142, TIC 193579687, TIC 313451588 (published 202
 - TIC 160519319: its eclipses are shallow (about 5 percent in TESS). Gaia DR4 does not list it as variable.
 - TIC 116162539: ZVAR lists our period, and a machine transit search (Planodia) lists 12.33 days, close to it. Gaia DR4 marks it as a possible variable, without a class.
 - TIC 277712246: a machine transit search (Planodia) lists half of our period. Gaia DR4 flags it as variable, without a class.
-- TIC 313451588, TIC 356228198, TIC 406518211 and TIC 160519319: only one kind of eclipse is seen, so the orbital period could be twice the value listed. The predicted times do not change.
+- TIC 356920090: Gaia DR4 does not list it as variable. ZVAR lists a third of our period (13.96 days) among its candidates, but TESS shows no eclipse at the times in between. The two time measurements differ by 6 to 7 minutes for the dates listed, so its error is 8 minutes.
+- TIC 353783699: its eclipses are shallow (about 8 percent in TESS) and the star is faint, so its times are less certain. The two time measurements differ by 16 to 18 minutes for the dates listed, so its error is 20 minutes. Gaia DR4 does not list it as variable.
+- TIC 356920090 and TIC 353783699: the last eclipses in the TESS data used here are from the summer of 2022, so the times assume that the periods have not changed since. ZTF data after that date agree with them, within errors of 10 to 25 minutes.
+- TIC 313451588, TIC 356228198, TIC 406518211, TIC 160519319, TIC 356920090 and TIC 353783699: only one kind of eclipse is seen, so the orbital period could be twice the value listed. The predicted times do not change.
 - No claim of discovery or priority is made. If you observe one of these, the file `PREDICTIONS.md` at this commit is the comparison.
 
 ## Data
