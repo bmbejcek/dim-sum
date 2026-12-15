@@ -28,10 +28,10 @@ Stars: TIC 219095442, TIC 233061142, TIC 193579687, TIC 313451588 (published 202
 - TIC 160519319: its eclipses are shallow (about 5 percent in TESS). Gaia DR4 does not list it as variable.
 - TIC 116162539: ZVAR lists our period, and a machine transit search (Planodia) lists 12.33 days, close to it. Gaia DR4 marks it as a possible variable, without a class.
 - TIC 277712246: a machine transit search (Planodia) lists half of our period. Gaia DR4 flags it as variable, without a class.
-- TIC 356920090: Gaia DR4 does not list it as variable. ZVAR lists a third of our period (13.96 days) among its candidates, but TESS shows no eclipse at the times in between. The two time measurements differ by 6 to 7 minutes for the dates listed, so its error is 8 minutes.
+- TIC 356920090: Gaia DR4 does not list it as variable. ZVAR lists a third of our period (13.96 days) among its candidates. The star has a second, shallow eclipse (about 2 percent deep in TESS) two thirds of the way through each orbit, which is not in the list of times, and nothing at one third, so the period is the longer one. The two time measurements differ by 6 to 7 minutes for the dates listed, so its error is 8 minutes.
 - TIC 353783699: its eclipses are shallow (about 8 percent in TESS) and the star is faint, so its times are less certain. The two time measurements differ by 16 to 18 minutes for the dates listed, so its error is 20 minutes. Gaia DR4 does not list it as variable.
 - TIC 356920090 and TIC 353783699: the last eclipses in the TESS data used here are from the summer of 2022, so the times assume that the periods have not changed since. ZTF data after that date agree with them, within errors of 10 to 25 minutes.
-- TIC 313451588, TIC 356228198, TIC 406518211, TIC 160519319, TIC 356920090 and TIC 353783699: only one kind of eclipse is seen, so the orbital period could be twice the value listed. The predicted times do not change.
+- TIC 313451588, TIC 356228198, TIC 406518211, TIC 160519319 and TIC 353783699: only one kind of eclipse is seen, so the orbital period could be twice the value listed. The predicted times do not change.
 - No claim of discovery or priority is made. If you observe one of these, the file `PREDICTIONS.md` at this commit is the comparison.
 
 ## Data
